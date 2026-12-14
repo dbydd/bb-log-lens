@@ -1,0 +1,51 @@
+{
+  "name": "bb-plugin-log-lens",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "logs",
+    "charts",
+    "training",
+    "metrics"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Log Lens",
+    "description": "Live training-log and experiment dashboards: heuristic metric charts, verification gates, comparison tables, and Colab telemetry.",
+    "branding": {
+      "icon": "Activity"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "host": "./host.ts"
+  },
+  "bbMarketplace": {},
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "test:py": "python3 -m unittest helpers/python/test_log_lens_viz.py"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.5.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "better-sqlite3": "^13.0.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "hono": "^4.11.9",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3",
+    "typescript": "^5.7.0"
+  }
+}

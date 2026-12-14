@@ -1,0 +1,26 @@
+.loglens-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.loglens-chart {
+  color-scheme: light dark;
+  /* omp's auto-graph draws with theme figure tokens; map them to bb's UI. */
+  --fg: var(--foreground);
+  --muted: var(--muted-foreground);
+  --border: var(--border);
+  --accent: var(--primary);
+  --surface: var(--card);
+  --c1: #2563eb;
+  --c2: #d97706;
+  --c3: #059669;
+  --c4: #db2777;
+  --c5: #7c3aed;
+  --c6: #0891b2;
+}
+
+.loglens-chart svg text {
+  font-family: inherit;
+}
