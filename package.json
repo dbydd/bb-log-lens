@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-log-lens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "keywords": [
     "bb-plugin",
@@ -23,7 +23,12 @@
     "app": "./app.tsx",
     "host": "./host.ts"
   },
-  "bbMarketplace": {},
+  "bbMarketplace": {
+    "category": "thread-content",
+    "secondaryCategories": [
+      "file-viewers-and-editors"
+    ]
+  },
   "scripts": {
     "build": "bb plugin build",
     "typecheck": "tsc --noEmit",
